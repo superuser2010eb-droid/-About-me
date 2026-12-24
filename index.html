@@ -1,14 +1,467 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============ PRIMARY SEO ============ -->
+  <title>عرفان باطنی | برنامه‌نویسی، شبکه، لینوکس و امنیت سایبری</title>
+  <meta name="description" content="وب‌سایت شخصی عرفان باطنی — علاقه‌مند به علوم کامپیوتر، توسعه سیستم‌عامل، مدیریت شبکه، لینوکس، پایتون، تیم آبی و امنیت سایبری. یادگیری، آزمایش و ساخت پروژه.">
+  <meta name="keywords" content="عرفان باطنی, برنامه نویسی, شبکه, لینوکس, امنیت سایبری, فناوری اطلاعات, مدیریت شبکه, پایتون, تیم آبی, سیستم عامل">
+  <meta name="author" content="Erfan Bateni">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="Erfan Bateni">
+
+  <!-- Google Search Console verification (در صورت نیاز جایگزین کنید) -->
+  <!-- <meta name="google-site-verification" content="YOUR-VERIFICATION-CODE"> -->
+
+  <link rel="canonical" href="https://bateni-net.ir/">
+  <link rel="alternate" hreflang="fa-IR" href="https://bateni-net.ir/">
+  <link rel="alternate" hreflang="fa" href="https://bateni-net.ir/">
+  <link rel="alternate" hreflang="en" href="https://bateni-net.ir/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://bateni-net.ir/">
+
+  <!-- ============ OPEN GRAPH ============ -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Erfan Bateni">
+  <meta property="og:title" content="عرفان باطنی | فضای کاری فنی شخصی">
+  <meta property="og:description" content="علاقه‌مند به سیستم‌عامل‌ها، شبکه‌ها، لینوکس و امنیت سایبری. یادگیری، آزمایش و ساخت پروژه.">
+  <meta property="og:url" content="https://bateni-net.ir/">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://bateni-net.ir/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="عرفان باطنی — فضای کاری فنی شخصی">
+  <meta property="profile:first_name" content="Erfan">
+  <meta property="profile:last_name" content="Bateni">
+
+  <!-- ============ TWITTER CARD ============ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="عرفان باطنی | فضای کاری فنی شخصی">
+  <meta name="twitter:description" content="علاقه‌مند به سیستم‌عامل‌ها، شبکه‌ها، لینوکس و امنیت سایبری.">
+  <meta name="twitter:image" content="https://bateni-net.ir/assets/og-image.png">
+  <meta name="twitter:image:alt" content="عرفان باطنی — فضای کاری فنی شخصی">
+
+  <!-- ============ ICONS / MANIFEST ============ -->
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- ============ STRUCTURED DATA ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://bateni-net.ir/#person",
+        "name": "Erfan Bateni",
+        "alternateName": "عرفان باطنی",
+        "url": "https://bateni-net.ir/",
+        "image": "https://bateni-net.ir/assets/og-image.png",
+        "description": "Interested in computer systems, networks, operating systems, Linux, Python, Blue Team and cybersecurity.",
+        "jobTitle": "Technology Enthusiast",
+        "knowsLanguage": ["fa-IR", "en"],
+        "knowsAbout": [
+          "Computer Science", "Operating Systems", "Operating System Development",
+          "Network Administration", "Networking", "Linux", "Python",
+          "Blue Team", "Cybersecurity", "Telecommunications",
+          "ICT", "System Analysis", "Information Technology"
+        ],
+        "sameAs": [
+          "https://github.com/YOUR-GITHUB",
+          "https://www.linkedin.com/in/YOUR-LINKEDIN",
+          "https://t.me/YOUR-TELEGRAM"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://bateni-net.ir/#website",
+        "url": "https://bateni-net.ir/",
+        "name": "Erfan Bateni",
+        "inLanguage": ["fa-IR", "en"],
+        "publisher": { "@id": "https://bateni-net.ir/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://bateni-net.ir/#profilepage",
+        "url": "https://bateni-net.ir/",
+        "name": "عرفان باطنی | فضای کاری فنی شخصی",
+        "inLanguage": "fa-IR",
+        "isPartOf": { "@id": "https://bateni-net.ir/#website" },
+        "about": { "@id": "https://bateni-net.ir/#person" },
+        "mainEntity": { "@id": "https://bateni-net.ir/#person" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://bateni-net.ir/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "خانه", "item": "https://bateni-net.ir/" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
+<body data-lang="fa">
 
-    <h1>Hi, my name is Erfan Bateni</h1>
-    <p>I will update this page soon .</p>
+  <a class="skip-link" href="#main">پرش به محتوا</a>
 
+  <header class="site-header">
+    <nav class="nav container" aria-label="ناوبری اصلی">
+      <a class="brand" href="#hero" aria-label="عرفان باطنی — خانه">
+        <span class="brand-mark" aria-hidden="true">EB</span>
+        <span class="brand-text">عرفان باطنی</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="باز و بسته کردن منو">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link">خانه</a></li>
+        <li><a href="#about" class="nav-link">درباره من</a></li>
+        <li><a href="#skills" class="nav-link">مهارت‌ها</a></li>
+        <li><a href="#projects" class="nav-link">پروژه‌ها</a></li>
+        <li><a href="#certificates" class="nav-link">گواهی‌ها</a></li>
+        <li><a href="#contact" class="nav-link">تماس</a></li>
+        <li class="nav-lang">
+          <a href="/en.html" lang="en" hreflang="en" class="lang-link" aria-label="Switch to English">EN</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-labelledby="hero-name">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">فضای کاری فنی شخصی</p>
+        <h1 id="hero-name" class="hero-name">
+          <span class="name-fa">عرفان باطنی</span>
+          <span class="name-en" lang="en" dir="ltr">Erfan Bateni</span>
+        </h1>
+        <div class="hero-underline" aria-hidden="true"></div>
+
+        <div class="terminal hero-terminal" role="img" aria-label="معرفی کوتاه به سبک ترمینال">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title" dir="ltr">erfan@workspace: ~</span>
+          </div>
+          <div class="terminal-body" dir="ltr">
+            <div class="term-line"><span class="prompt">$</span> <span id="hero-line1" class="typed"></span><span class="cursor" id="hero-cursor1">▋</span></div>
+            <div class="term-line"><span class="prompt">$</span> <span id="hero-line2" class="typed"></span><span class="cursor" id="hero-cursor2" hidden>▋</span></div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">مشاهده پروژه‌ها</a>
+          <a href="#about" class="btn btn-ghost">درباره من</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title">درباره من</h2>
+        <div class="about-grid">
+          <p class="about-lead">
+            من عرفان باطنی هستم. به سیستم‌های کامپیوتری، شبکه‌ها، سیستم‌عامل‌ها، امنیت سایبری و فناوری اطلاعات علاقه دارم.
+          </p>
+          <div class="about-body">
+            <p>
+              بیشتر وقتم را صرف یادگیری، آزمایش و ساختن پروژه‌های کوچک و بزرگ می‌کنم تا درکم از نحوه کار سیستم‌ها بهتر شود.
+              از کار با لینوکس، نوشتن کد پایتون و بررسی رفتار شبکه‌ها لذت می‌برم و همیشه دنبال یادگیری چیزهای تازه‌ام.
+            </p>
+            <p>
+              هدفم این است که دانش فنی‌ام را قدم‌به‌قدم عمیق‌تر کنم و آنچه یاد می‌گیرم را در عمل پیاده کنم.
+              این وب‌سایت فضایی برای ثبت مسیر یادگیری و پروژه‌هایم است.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">مهارت‌ها و علاقه‌مندی‌ها</h2>
+        <p class="section-sub">حوزه‌هایی که در آن‌ها یاد می‌گیرم و کار می‌کنم</p>
+        <ul class="skills-grid">
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🐍</span><span class="skill-name">پایتون</span><span class="skill-tag" dir="ltr">Python</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🐧</span><span class="skill-name">لینوکس</span><span class="skill-tag" dir="ltr">Linux</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🌐</span><span class="skill-name">شبکه</span><span class="skill-tag" dir="ltr">Networking</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🛠️</span><span class="skill-name">مدیریت شبکه</span><span class="skill-tag" dir="ltr">Network Admin</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🛡️</span><span class="skill-name">تیم آبی</span><span class="skill-tag" dir="ltr">Blue Team</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">🔒</span><span class="skill-name">امنیت سایبری</span><span class="skill-tag" dir="ltr">Cybersecurity</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">⚙️</span><span class="skill-name">سیستم‌عامل</span><span class="skill-tag" dir="ltr">Operating Systems</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">📡</span><span class="skill-name">فناوری اطلاعات</span><span class="skill-tag" dir="ltr">ICT</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">📶</span><span class="skill-name">مخابرات</span><span class="skill-tag" dir="ltr">Telecommunications</span></li>
+          <li class="skill-card"><span class="skill-icon" aria-hidden="true">📊</span><span class="skill-name">تحلیل سیستم</span><span class="skill-tag" dir="ltr">System Analysis</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">پروژه‌ها</h2>
+        <p class="section-sub">پروژه‌هایی که روی آن‌ها کار کرده‌ام یا در حال یادگیری‌شان هستم</p>
+
+        <div class="accordion" id="projects-accordion">
+
+          <article class="accordion-item">
+            <h3 class="accordion-heading">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="proj-aapt">
+                <span class="acc-title">AAPT</span>
+                <span class="acc-summary">ابزار تحلیل و پردازش بسته‌های شبکه</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="proj-aapt" hidden>
+              <div class="acc-content">
+                <p>AAPT یک ابزار آزمایشی برای تحلیل و پردازش بسته‌های شبکه است. هدف آن درک بهتر نحوه حرکت داده‌ها در شبکه و بررسی ساختار بسته‌هاست.</p>
+                <h4>تکنولوژی‌ها</h4>
+                <ul class="tech-list">
+                  <li>Python</li><li>Scapy</li><li>Linux</li><li>Networking</li>
+                </ul>
+
+                <div class="terminal" data-terminal="aapt" role="img" aria-label="نمایش ترمینال پروژه AAPT">
+                  <div class="terminal-bar">
+                    <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                    <span class="terminal-title" dir="ltr">aapt — demo</span>
+                    <button class="terminal-replay" type="button" data-replay="aapt" aria-label="پخش دوباره نمایش">↻</button>
+                  </div>
+                  <div class="terminal-body" dir="ltr">
+                    <div class="term-line"><span class="prompt">$</span> <span class="term-typed" data-line="0"></span></div>
+                    <div class="term-line term-out" data-line="1"></div>
+                    <div class="term-line term-out" data-line="2"></div>
+                    <div class="term-line term-out" data-line="3"></div>
+                  </div>
+                </div>
+
+                <p class="placeholder-link">لینک پروژه: <span class="link-placeholder">[ لینک قرار داده شود ]</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <h3 class="accordion-heading">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="proj-bluewall">
+                <span class="acc-title">Blue Wall</span>
+                <span class="acc-summary">بررسی و پایش رویدادهای امنیتی</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="proj-bluewall" hidden>
+              <div class="acc-content">
+                <p>Blue Wall مجموعه‌ای از اسکریپت‌ها و ابزارهای ساده برای پایش رویدادهای امنیتی و بررسی لاگ‌ها در محیط‌های لینوکسی است. تمرکز آن روی مفاهیم تیم آبی و تشخیص فعالیت‌های غیرعادی است.</p>
+                <h4>تکنولوژی‌ها</h4>
+                <ul class="tech-list">
+                  <li>Python</li><li>Bash</li><li>Linux</li><li>Blue Team</li>
+                </ul>
+
+                <div class="terminal" data-terminal="bluewall" role="img" aria-label="نمایش ترمینال پروژه Blue Wall">
+                  <div class="terminal-bar">
+                    <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                    <span class="terminal-title" dir="ltr">blue-wall — demo</span>
+                    <button class="terminal-replay" type="button" data-replay="bluewall" aria-label="پخش دوباره نمایش">↻</button>
+                  </div>
+                  <div class="terminal-body" dir="ltr">
+                    <div class="term-line"><span class="prompt">$</span> <span class="term-typed" data-line="0"></span></div>
+                    <div class="term-line term-out" data-line="1"></div>
+                    <div class="term-line term-out" data-line="2"></div>
+                    <div class="term-line term-out" data-line="3"></div>
+                  </div>
+                </div>
+
+                <p class="placeholder-link">لینک پروژه: <span class="link-placeholder">[ لینک قرار داده شود ]</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <h3 class="accordion-heading">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="proj-netanalyzer">
+                <span class="acc-title">Network Analyzer</span>
+                <span class="acc-summary">ابزار ساده تحلیل ترافیک شبکه</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="proj-netanalyzer" hidden>
+              <div class="acc-content">
+                <p>Network Analyzer یک ابزار آزمایشی برای مشاهده و تحلیل ترافیک شبکه است. این پروژه به من کمک کرد تا مفاهیم پروتکل‌ها، آدرس‌دهی و جریان داده در شبکه را بهتر درک کنم.</p>
+                <h4>تکنولوژی‌ها</h4>
+                <ul class="tech-list">
+                  <li>Python</li><li>Socket</li><li>Networking</li><li>Linux</li>
+                </ul>
+
+                <div class="terminal" data-terminal="netanalyzer" role="img" aria-label="نمایش ترمینال پروژه Network Analyzer">
+                  <div class="terminal-bar">
+                    <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                    <span class="terminal-title" dir="ltr">net-analyzer — demo</span>
+                    <button class="terminal-replay" type="button" data-replay="netanalyzer" aria-label="پخش دوباره نمایش">↻</button>
+                  </div>
+                  <div class="terminal-body" dir="ltr">
+                    <div class="term-line"><span class="prompt">$</span> <span class="term-typed" data-line="0"></span></div>
+                    <div class="term-line term-out" data-line="1"></div>
+                    <div class="term-line term-out" data-line="2"></div>
+                    <div class="term-line term-out" data-line="3"></div>
+                  </div>
+                </div>
+
+                <p class="placeholder-link">لینک پروژه: <span class="link-placeholder">[ لینک قرار داده شود ]</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item accordion-private">
+            <h3 class="accordion-heading">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="proj-private1">
+                <span class="acc-title">پروژه خصوصی — تشخیص اطلاعات هویتی</span>
+                <span class="acc-summary">پروژه خصوصی</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="proj-private1" hidden>
+              <div class="acc-content">
+                <p>این یک پروژه خصوصی است که روی تشخیص و پردازش اطلاعات هویتی تمرکز دارد. به دلیل ماهیت حساس، نام و جزئیات پیاده‌سازی آن به صورت عمومی منتشر نمی‌شود.</p>
+                <p class="private-note">🔒 پروژه خصوصی — جزئیات فنی محرمانه است.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item accordion-private">
+            <h3 class="accordion-heading">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="proj-private2">
+                <span class="acc-title">پروژه خصوصی — پردازش اطلاعات</span>
+                <span class="acc-summary">پروژه خصوصی</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="proj-private2" hidden>
+              <div class="acc-content">
+                <p>این پروژه نیز خصوصی است و به پردازش و تحلیل اطلاعات مرتبط با هویت می‌پردازد. اطلاعات بیشتر به صورت عمومی در دسترس نیست.</p>
+                <p class="private-note">🔒 پروژه خصوصی — جزئیات فنی محرمانه است.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section section-alt" aria-labelledby="certs-title">
+      <div class="container">
+        <h2 id="certs-title" class="section-title">گواهی‌ها</h2>
+        <p class="section-sub">گواهی‌نامه‌های من در یک نگاه</p>
+
+        <div class="cert-grid">
+          <!-- CERTIFICATE PLACEHOLDER 1 -->
+          <!-- TODO: Replace the img src with your real certificate image path, e.g. /assets/certificates/cert-1.jpg -->
+          <button class="cert-card" type="button" data-cert="cert1" aria-label="مشاهده گواهی: عنوان گواهی">
+            <div class="cert-img-wrap">
+              <img src="/assets/certificates/placeholder.svg" alt="تصویر گواهی: عنوان گواهی" loading="lazy" width="400" height="280">
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">عنوان گواهی</h3>
+              <p class="cert-org">سازمان صادرکننده</p>
+              <p class="cert-date">تاریخ صدور</p>
+            </div>
+          </button>
+
+          <!-- CERTIFICATE PLACEHOLDER 2 -->
+          <button class="cert-card" type="button" data-cert="cert2" aria-label="مشاهده گواهی: عنوان گواهی">
+            <div class="cert-img-wrap">
+              <img src="/assets/certificates/placeholder.svg" alt="تصویر گواهی: عنوان گواهی" loading="lazy" width="400" height="280">
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">عنوان گواهی</h3>
+              <p class="cert-org">سازمان صادرکننده</p>
+              <p class="cert-date">تاریخ صدور</p>
+            </div>
+          </button>
+
+          <!-- CERTIFICATE PLACEHOLDER 3 -->
+          <button class="cert-card" type="button" data-cert="cert3" aria-label="مشاهده گواهی: عنوان گواهی">
+            <div class="cert-img-wrap">
+              <img src="/assets/certificates/placeholder.svg" alt="تصویر گواهی: عنوان گواهی" loading="lazy" width="400" height="280">
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">عنوان گواهی</h3>
+              <p class="cert-org">سازمان صادرکننده</p>
+              <p class="cert-date">تاریخ صدور</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">تماس</h2>
+        <p class="section-sub">راه‌های ارتباطی</p>
+        <ul class="contact-list">
+          <li><span class="contact-label">ایمیل</span><span class="contact-value link-placeholder">[ ایمیل شما ]</span></li>
+          <li><span class="contact-label">GitHub</span><span class="contact-value link-placeholder">[ نام کاربری GitHub ]</span></li>
+          <li><span class="contact-label">LinkedIn</span><span class="contact-value link-placeholder">[ لینک LinkedIn ]</span></li>
+          <li><span class="contact-label">Telegram</span><span class="contact-value link-placeholder">[ نام کاربری Telegram ]</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="caption-section" aria-label="پیام چرخشی">
+      <div class="container">
+        <p class="rotating-caption" id="rotating-caption" aria-live="polite">همیشه در حال یادگیری، همیشه در حال کاوش.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">EB</span>
+        <span>عرفان باطنی</span>
+      </div>
+      <p class="footer-caption">ساخته‌شده با HTML، CSS و JavaScript — بدون فریم‌ورک.</p>
+      <div class="footer-links">
+        <a href="/" lang="fa" hreflang="fa">فارسی</a>
+        <span aria-hidden="true">·</span>
+        <a href="/en.html" lang="en" hreflang="en">English</a>
+      </div>
+      <p class="footer-year">© <span id="year">2025</span> Erfan Bateni</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" aria-label="بستن" data-close-modal>×</button>
+      <img class="modal-img" id="modal-img" src="" alt="">
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-org" id="modal-org"></p>
+      <p class="modal-date" id="modal-date"></p>
+    </div>
+  </div>
+
+  <script src="/script.js"></script>
 </body>
 </html>

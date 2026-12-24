@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://bateni-net.ir/</loc>
+    <!-- تاریخ آخرین ویرایش هر صفحه را اینجا به‌روز کنید -->
+    <lastmod>2025-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://bateni-net.ir/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://bateni-net.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bateni-net.ir/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bateni-net.ir/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bateni-net.ir/assets/og-image.png</image:loc>
+      <image:title>عرفان باطنی — فضای کاری فنی شخصی</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://bateni-net.ir/en.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://bateni-net.ir/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://bateni-net.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bateni-net.ir/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bateni-net.ir/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bateni-net.ir/assets/og-image.png</image:loc>
+      <image:title>Erfan Bateni — Personal Technical Workspace</image:title>
+    </image:image>
+  </url>
+
+</urlset>
